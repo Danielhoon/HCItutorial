@@ -1,0 +1,10 @@
+{
+  "description": "Explore local organization spaces through an interactive visual scene with adjustable views, informative panels, audio feedback, and guided controls.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
