@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "C:/Users/ASUS/Downloads/Interactive Exhibit Explorer",
+  "configFile": "C:/Users/ASUS/Downloads/Interactive Exhibit Explorer/vite.config.ts",
+  "mode": "development",
+  "pid": 9392,
+  "startTime": "win32:639319110632288639",
+  "urls": {
+    "local": [
+      "http://127.0.0.1:8443/"
+    ],
+    "network": []
+  }
+}
